@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.DashCastNet/dashcast-mcp",
+  "title": "DashCast",
+  "description": "Let AI agents make narrated tutorial videos of your web app: write a YAML scenario, DashCast films it.",
+  "version": "1.0.0",
+  "websiteUrl": "https://dashcast.net",
+  "repository": { "url": "https://github.com/DashCastNet/dashcast-mcp", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dashcast.net/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <API key> (create it on your DashCast account page; keys start with dck_)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
